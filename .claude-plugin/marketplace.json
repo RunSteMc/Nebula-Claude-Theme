@@ -1,0 +1,6 @@
+{
+  "name": "ifstatements",
+  "description": "If Statements themes for Claude",
+  "owner": { "name": "If Statements" },
+  "plugins": [{ "name": "nebula-theme", "source": "./" }]
+}
